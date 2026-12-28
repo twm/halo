@@ -78,6 +78,7 @@
     />
     {#if step !== null}
         <button
+            type="button"
             disabled={min == null || value - step < min}
             onclick={() => {
                 value -= step
@@ -85,6 +86,7 @@
             }}>-{frac(step)}</button
         >
         <button
+            type="button"
             disabled={max == null || value + step > max}
             onclick={() => {
                 value += step
