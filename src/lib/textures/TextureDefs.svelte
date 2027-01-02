@@ -4,7 +4,7 @@
 
 <svg>
     <defs>
-        {#each TEXTURES as tex}
+        {#each TEXTURES as tex (tex.id)}
             <pattern
                 id={tex.id}
                 viewBox={`0 0 ${tex.widthIn} ${tex.heightIn}`}

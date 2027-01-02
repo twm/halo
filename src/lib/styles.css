@@ -3,14 +3,14 @@
     font-weight: 400;
     font-style: normal;
     font-stretch: normal;
-    src: url("$lib/vendor/zilla-slab/ZillaSlab-Regular.woff2") format("woff2");
+    src: url("./vendor/zilla-slab/ZillaSlab-Regular.woff2") format("woff2");
 }
 @font-face {
     font-family: "Zilla Slab";
     font-weight: 700;
     font-style: normal;
     font-stretch: normal;
-    src: url("$lib/vendor/zilla-slab/ZillaSlab-Bold.woff2") format("woff2");
+    src: url("./vendor/zilla-slab/ZillaSlab-Bold.woff2") format("woff2");
 }
 
 :root {

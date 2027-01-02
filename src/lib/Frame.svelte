@@ -7,7 +7,7 @@
         frameWidth,
         frameWidthMax,
         material,
-    } from "$lib/stores"
+    } from "#lib/stores"
 
     /**
      * (0, 0)          (l, 0)

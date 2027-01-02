@@ -1,5 +1,5 @@
 import { describe, test, expect } from "vitest"
-import { frac, parseFrac } from "$lib/frac"
+import { frac, parseFrac } from "#lib/frac"
 
 describe("frac renders numbers as mixed fractions", () => {
     const cases: [number, string][] = [

@@ -77,8 +77,8 @@ export function parseFrac(s: string): number {
         }
     }
 
-    const [lastStart] = matches[matches.length - 1].indices![5]
-    if (lastStart !== s.length) {
+    const lastIndex = matches[matches.length - 1].indices![5]
+    if (lastIndex === undefined || lastIndex[0] !== s.length) {
         // Failure to match, or trailing whitespace or other gunk.
         return NaN
     }
