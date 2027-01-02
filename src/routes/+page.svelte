@@ -1,9 +1,9 @@
 <script lang="ts">
-    import Layout from "$lib/Layout.svelte"
-    import Frame from "$lib/Frame.svelte"
-    import Form from "$lib/Form.svelte"
-    import PartList from "$lib/PartList.svelte"
-    import TextureDefs from "$lib/textures/TextureDefs.svelte"
+    import Layout from "#lib/Layout.svelte"
+    import Frame from "#lib/Frame.svelte"
+    import Form from "#lib/Form.svelte"
+    import PartList from "#lib/PartList.svelte"
+    import TextureDefs from "#lib/textures/TextureDefs.svelte"
 </script>
 
 <svelte:head>

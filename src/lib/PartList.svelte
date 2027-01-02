@@ -1,7 +1,7 @@
 <script lang="ts">
-    import type { Part } from "$lib/stores"
-    import { frac } from "$lib/frac"
-    import { parts } from "$lib/stores"
+    import type { Part } from "#lib/stores"
+    import { frac } from "#lib/frac"
+    import { parts } from "#lib/stores"
 
     function* gapped(parts: Part[], gap: number): IterableIterator<[number, Part]> {
         let y = 0
@@ -30,7 +30,7 @@
     viewBox={`0 0 ${totalWidth} ${totalHeight}`}
     preserveAspectRatio="xMinYMid meet"
 >
-    {#each gapped($parts, gap) as [y, part]}
+    {#each gapped($parts, gap) as [y, part] (y)}
         <rect
             x="0"
             {y}
@@ -50,7 +50,7 @@
         </tr>
     </thead>
     <tbody>
-        {#each $parts as part}
+        {#each $parts as part (part)}
             <tr>
                 <td>{part.count}</td>
                 <td>{frac(part.width)} × {frac(part.length)}</td>

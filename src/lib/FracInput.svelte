@@ -1,8 +1,8 @@
 <script lang="ts">
     import { run } from "svelte/legacy"
 
-    import { frac, parseFrac } from "$lib/frac"
-    import Input from "$lib/Input.svelte"
+    import { frac, parseFrac } from "#lib/frac"
+    import Input from "#lib/Input.svelte"
 
     function validate(input: Input, v: number, min: number | null, max: number | null) {
         if (isNaN(v)) {
@@ -83,16 +83,20 @@
             onclick={() => {
                 value -= step
                 rawValue = frac(value)
-            }}>-{frac(step)}</button
+            }}
         >
+            -{frac(step)}
+        </button>
         <button
             type="button"
             disabled={max == null || value + step > max}
             onclick={() => {
                 value += step
                 rawValue = frac(value)
-            }}>+{frac(step)}</button
+            }}
         >
+            +{frac(step)}
+        </button>
     {/if}
 </span>
 

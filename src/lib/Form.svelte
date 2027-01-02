@@ -11,10 +11,10 @@
         rabbetWidthMin,
         material,
         MATERIALS,
-    } from "$lib/stores"
-    import { frac } from "$lib/frac"
-    import Input from "$lib/Input.svelte"
-    import FracInput from "$lib/FracInput.svelte"
+    } from "#lib/stores"
+    import { frac } from "#lib/frac"
+    import Input from "#lib/Input.svelte"
+    import FracInput from "#lib/FracInput.svelte"
 </script>
 
 <h2>Inputs</h2>
@@ -49,7 +49,7 @@
 
     <label for="material"> Material </label>
     <select id="material" bind:value={$material}>
-        {#each MATERIALS as material}
+        {#each MATERIALS as material (material.name)}
             <option value={material}>{material.name}</option>
         {/each}
     </select>
